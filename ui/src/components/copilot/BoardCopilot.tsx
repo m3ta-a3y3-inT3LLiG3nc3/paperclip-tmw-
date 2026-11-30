@@ -27,7 +27,6 @@ function useCopilotAvailable(): boolean {
       return res.ok;
     },
     staleTime: 5 * 60_000,
-    retry: false,
   });
   return data === true;
 }
